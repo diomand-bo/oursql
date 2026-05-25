@@ -1,0 +1,17 @@
+{
+  "files.exclude": {
+    "**/build": true,
+    "**/CMakeFiles": true
+  },
+  "search.exclude": {
+    "**/build": true,
+    "**/CMakeFiles": true
+  },
+  "files.watcherExclude": {
+    "**/build/**": true,
+    "**/CMakeFiles/**": true
+  },
+  "C_Cpp.errorSquiggles": "disabled",
+  "C_Cpp.intelliSenseEngineFallback": "enabled"
+}
+

@@ -1,0 +1,5 @@
+id	INT	PRIMARY
+name	STRING
+price	DOUBLE
+is_full	BOOL
+pricedate	DATE

@@ -1,0 +1,3 @@
+user_id	INT	PRIMARY
+product_id	INT	PRIMARY
+goods	STRING

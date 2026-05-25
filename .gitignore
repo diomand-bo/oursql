@@ -1,0 +1,10 @@
+build/
+*.exe
+*.o
+*.a
+minidb
+minidb_client
+minidb_server
+oursql
+oursql_client
+oursql_server

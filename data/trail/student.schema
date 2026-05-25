@@ -1,0 +1,4 @@
+id	INT	PRIMARY
+name	STRING
+age	INT
+sex	STRING
